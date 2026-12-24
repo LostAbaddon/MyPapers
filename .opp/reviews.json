@@ -1,7 +1,7 @@
 {
   "schema": "opp.reviews/1.0.0",
   "id": "k_wZcbeeQYRREy0ya5",
-  "issued_at": "2026-12-24T15:27:45Z",
+  "issued_at": "2026-12-24T15:30:05Z",
   "reviews": [
     {
       "review_id": "r_01MAM8V0NXHPWT40DDZNJ2TKAB",
@@ -15,11 +15,17 @@
       "created_at": "2026-12-24T14:56:47Z",
       "rating": 10,
       "comment": "有点意思！"
+    },
+    {
+      "review_id": "r_01MAMARYRXGJX19QJ3DAKX4ECX",
+      "paper_id": "opp:sha256:b7b08989b548e951db8d7ca538d49f9213c53ca6df3b6c3556045c1ba77185f9",
+      "created_at": "2026-12-24T15:30:05Z",
+      "comment": "有人来评分嘛？"
     }
   ],
   "sig": {
     "alg": "Ed25519",
     "key_id": "k_wZcbeeQYRREy0ya5",
-    "value": "bGMD7G3yg8B59jaKNExa4SP7Eoh_VEOGUBS8NApGdGT9MmGjaZfoe37_9fwJVmulCWVoK1jrTu-ultGpJY3NAw"
+    "value": "L609Psh_0oKoFAaZgH7VRTiVquxjgwkAHJcCVuY3c5Z4ofy_WskWfyvTsKtUhtIGS8_Wa16tcO4CGA-pK2rFCw"
   }
 }
