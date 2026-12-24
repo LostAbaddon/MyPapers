@@ -1,7 +1,7 @@
 {
   "schema": "opp.papers/1.0.0",
   "id": "k_uMOPgH06LSMr4HUI",
-  "issued_at": "2026-12-24T12:00:27Z",
+  "issued_at": "2026-12-24T12:36:14Z",
   "entries": [
     {
       "entry_id": "e_01MAKYS3JPR83D3CGSFDTMT5RG",
@@ -26,11 +26,37 @@
         }
       ],
       "year": 2026
+    },
+    {
+      "entry_id": "e_01MAM0TKKARC6WAHF73825WAV5",
+      "paper_id": "opp:sha256:b7b08989b548e951db8d7ca538d49f9213c53ca6df3b6c3556045c1ba77185f9",
+      "title": "测试",
+      "authors": [
+        {
+          "name": "Tartarus"
+        }
+      ],
+      "published_at": "2026-12-24T12:36:14Z",
+      "publisher_role": "author",
+      "categories": [
+        "TEST"
+      ],
+      "abstract": "还是测试",
+      "contents": [
+        {
+          "format": "markdown",
+          "path": "papers/e_01MAM0TKKARC6WAHF73825WAV5/test_paper.md",
+          "size": 113,
+          "sha256": "478ba893d0a9a70fb365fbc4d6306e6f3ec4a3df4a74da70af6b143512e7f896",
+          "name": "test_paper.md"
+        }
+      ],
+      "year": 2026
     }
   ],
   "sig": {
     "alg": "Ed25519",
     "key_id": "k_uMOPgH06LSMr4HUI",
-    "value": "u36lwzgqKJWb4OVjFb_1vTD40dQCm25fxHUKA7oqQgCz4mVa7vD3rB0-71SSP5aZJ7EyIjG1SPcCAzue6RGYDw"
+    "value": "WkCzgHV_jEjupsauVGppi12zdIsP-RMwg76f3eNoD11zWWuGXUg99iqkTlvldpVX6S5MycFJTHQlBEux3G92BA"
   }
 }
