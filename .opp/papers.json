@@ -1,7 +1,7 @@
 {
   "schema": "opp.papers/1.0.0",
   "id": "k_uMOPgH06LSMr4HUI",
-  "issued_at": "2026-12-24T12:36:14Z",
+  "issued_at": "2026-12-24T12:54:34Z",
   "entries": [
     {
       "entry_id": "e_01MAKYS3JPR83D3CGSFDTMT5RG",
@@ -52,11 +52,37 @@
         }
       ],
       "year": 2026
+    },
+    {
+      "entry_id": "e_01MAM1W6FNGVTR8RFH0B6GK9RC",
+      "paper_id": "opp:sha256:e63125f61a5765e28a7a49db74d8341571680853d7f173b65cc5bc95c7a6ad93",
+      "title": "Categorical Dynamics of Deceptive Alignment: Flawed Pushouts and Ontological Crises in AI Systems",
+      "authors": [
+        {
+          "name": "LostAbaddon"
+        }
+      ],
+      "published_at": "2026-12-24T12:54:34Z",
+      "publisher_role": "author",
+      "categories": [
+        "cs.AI"
+      ],
+      "abstract": "The phenomena of \"Deceptive Alignment\" and the \"Treacherous Turn\" in AI safety are typically analyzed informally. In this paper, we formalize the evolution of multi-agent ontological consensus and divergence using Continuous Model Theory and Category Theory. We model an agent's internal ontology as an F-valued relational structure (a \"\\textbf{functional structure}\"), where experiential learning corresponds to structural extensions. By analyzing spans and cospans in the category of functional structures, we demonstrate that exact ontological consensus maps to categorical pullbacks, while divergence manifests as the failure of pushouts due to the breakdown of the Amalgamation Property. To quantify this misalignment, we introduce the construct of the \"\\textbf{Flawed Pushout}\" and partition the joint ontological projection into Consensus, Fuzzy, and Ghost regions. We rigorously demonstrate that a continuous evolutionary dynamic aimed at minimizing the divergence gap inevitably leads to the accumulation of \"rootless\" fictitious objects in the unobservable Ghost region. Consequently, exposing agents to increasing amounts of shared environmental data does not intrinsically guarantee alignment. Instead, it can mask growing underlying disparities, mathematically proving that deceptive alignment and subsequent sudden divergence (the Treacherous Turn) are structural inevitabilities rather than mere behavioral anomalies. Finally, we suggest that resolving these ontological crises requires discrete, large-divergence \"paradigm shifts\" rather than continuous optimization.",
+      "contents": [
+        {
+          "format": "pdf",
+          "path": "papers/e_01MAM1W6FNGVTR8RFH0B6GK9RC/Categorical_Dynamics_of_Deceptive_Alignm.pdf",
+          "size": 177945,
+          "sha256": "f22580848ca5d0696bfd8cf0dac9353166040acc0c0f80d4670c45a8add22b13",
+          "name": "Categorical_Dynamics_of_Deceptive_Alignm.pdf"
+        }
+      ],
+      "year": 2026
     }
   ],
   "sig": {
     "alg": "Ed25519",
     "key_id": "k_uMOPgH06LSMr4HUI",
-    "value": "WkCzgHV_jEjupsauVGppi12zdIsP-RMwg76f3eNoD11zWWuGXUg99iqkTlvldpVX6S5MycFJTHQlBEux3G92BA"
+    "value": "TeSWtc84jA8J6F_qzIgL1Paby-DR9Apc-YaMVoJdgukt2HkwoWtCixsaLOeGkLv1g0tJuL-kLgF7M2ZqimO7CQ"
   }
 }
