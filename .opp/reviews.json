@@ -1,7 +1,7 @@
 {
   "schema": "opp.reviews/1.0.0",
-  "id": "k_PtUews65ID_8eD5h",
-  "issued_at": "2026-12-24T15:09:41Z",
+  "id": "k_wZcbeeQYRREy0ya5",
+  "issued_at": "2026-12-24T15:27:45Z",
   "reviews": [
     {
       "review_id": "r_01MAM8V0NXHPWT40DDZNJ2TKAB",
@@ -19,7 +19,7 @@
   ],
   "sig": {
     "alg": "Ed25519",
-    "key_id": "k_PtUews65ID_8eD5h",
-    "value": "w8vlLAV0a6kO3pprltc_iVPzrm42PDoqA26Q2Lh-2lbdmm-i9b4eNf4blGvzS5J00Qm5-AMl5VD_V9wzI-4FBg"
+    "key_id": "k_wZcbeeQYRREy0ya5",
+    "value": "bGMD7G3yg8B59jaKNExa4SP7Eoh_VEOGUBS8NApGdGT9MmGjaZfoe37_9fwJVmulCWVoK1jrTu-ultGpJY3NAw"
   }
 }
