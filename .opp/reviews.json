@@ -1,18 +1,25 @@
 {
   "schema": "opp.reviews/1.0.0",
   "id": "k_PtUews65ID_8eD5h",
-  "issued_at": "2026-12-24T14:56:16Z",
+  "issued_at": "2026-12-24T15:09:41Z",
   "reviews": [
     {
       "review_id": "r_01MAM8V0NXHPWT40DDZNJ2TKAB",
       "paper_id": "opp:sha256:7522d1dec89584d2fda3a1564866d38cb9cb6dd961b704888630cedc7a20c597",
       "created_at": "2026-12-24T14:56:16Z",
       "rating": 10
+    },
+    {
+      "review_id": "r_01MAM8VZARMX7D1RQKGQ43EKP0",
+      "paper_id": "opp:sha256:7522d1dec89584d2fda3a1564866d38cb9cb6dd961b704888630cedc7a20c597",
+      "created_at": "2026-12-24T14:56:47Z",
+      "rating": 10,
+      "comment": "有点意思！"
     }
   ],
   "sig": {
     "alg": "Ed25519",
     "key_id": "k_PtUews65ID_8eD5h",
-    "value": "0mjlEIKjv6TEimGjG0b0ajCLCBzdnlrrWP99kJl74pi8T09UAKtNMFvZu9yCXDg_CgkBcpgxDcCX93ZTC6jIBw"
+    "value": "w8vlLAV0a6kO3pprltc_iVPzrm42PDoqA26Q2Lh-2lbdmm-i9b4eNf4blGvzS5J00Qm5-AMl5VD_V9wzI-4FBg"
   }
 }
