@@ -1,0 +1,23 @@
+{
+  "schema": "opp.publisher/1.0.0",
+  "id": "k_uMOPgH06LSMr4HUI",
+  "kind": "individual",
+  "display_name": "LostAbaddon",
+  "issued_at": "2026-12-24T10:13:35Z",
+  "keys": [
+    {
+      "key_id": "k_uMOPgH06LSMr4HUI",
+      "alg": "Ed25519",
+      "public_key": "J67sWG_hdY2T37EfLSQlkilZ3qQ3ZUu3P4bIT_Y-sDw",
+      "valid_from": "2026-12-24T10:13:35Z",
+      "valid_until": null
+    }
+  ],
+  "rotations": [],
+  "revoked_keys": [],
+  "sig": {
+    "alg": "Ed25519",
+    "key_id": "k_uMOPgH06LSMr4HUI",
+    "value": "0SZg-fYIKrOOPipAWzX0bbHm3xZ65DVfBvHhxYEsCNk2UvuNr5Kmyuz759FG7o2Tg7TW64sa6Hn4Qz-Sb98zCA"
+  }
+}
