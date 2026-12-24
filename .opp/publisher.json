@@ -1,15 +1,15 @@
 {
   "schema": "opp.publisher/1.0.0",
-  "id": "k_uMOPgH06LSMr4HUI",
+  "id": "k_PtUews65ID_8eD5h",
   "kind": "individual",
-  "display_name": "LostAbaddon",
-  "issued_at": "2026-12-24T10:13:35Z",
+  "display_name": "lostabaddon",
+  "issued_at": "2026-12-24T14:09:47Z",
   "keys": [
     {
-      "key_id": "k_uMOPgH06LSMr4HUI",
+      "key_id": "k_PtUews65ID_8eD5h",
       "alg": "Ed25519",
-      "public_key": "J67sWG_hdY2T37EfLSQlkilZ3qQ3ZUu3P4bIT_Y-sDw",
-      "valid_from": "2026-12-24T10:13:35Z",
+      "public_key": "BtTYpcXiI4h1D5MkU_uocuNzhLXeQNbpDI_Oalv6IXY",
+      "valid_from": "2026-12-24T14:09:47Z",
       "valid_until": null
     }
   ],
@@ -17,7 +17,7 @@
   "revoked_keys": [],
   "sig": {
     "alg": "Ed25519",
-    "key_id": "k_uMOPgH06LSMr4HUI",
-    "value": "0SZg-fYIKrOOPipAWzX0bbHm3xZ65DVfBvHhxYEsCNk2UvuNr5Kmyuz759FG7o2Tg7TW64sa6Hn4Qz-Sb98zCA"
+    "key_id": "k_PtUews65ID_8eD5h",
+    "value": "mbo2kF64VfnyHh5SirNbJPrSfoY4K30dek-7oHjUgOwoZUTRmWTzyMlu2qNN8Aeqji1PEwrPc8z5d0ybkDmaDw"
   }
 }
