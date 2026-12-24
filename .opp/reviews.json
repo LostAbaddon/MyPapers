@@ -1,0 +1,11 @@
+{
+  "schema": "opp.reviews/1.0.0",
+  "id": "k_uMOPgH06LSMr4HUI",
+  "issued_at": "2026-12-24T10:13:37Z",
+  "reviews": [],
+  "sig": {
+    "alg": "Ed25519",
+    "key_id": "k_uMOPgH06LSMr4HUI",
+    "value": "IrQyNAA5XT2RM4fr2ig9DdpRF0392WfBLf8lgOaOe4yrvdssLauP3A2rTQM_sKx_-tPim7PPzuOxRlDWcYuFAA"
+  }
+}

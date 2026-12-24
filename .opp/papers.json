@@ -1,0 +1,11 @@
+{
+  "schema": "opp.papers/1.0.0",
+  "id": "k_uMOPgH06LSMr4HUI",
+  "issued_at": "2026-12-24T10:13:37Z",
+  "entries": [],
+  "sig": {
+    "alg": "Ed25519",
+    "key_id": "k_uMOPgH06LSMr4HUI",
+    "value": "znK8xTWqOW2pPzh7WJxWSh5vLhcGG9yjOJQPsg7d9z3S3t6KjttItDGULIPHtaZBPGjAIAzoLkjjLF_EOMsUCg"
+  }
+}
