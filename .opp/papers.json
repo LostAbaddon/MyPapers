@@ -1,11 +1,36 @@
 {
   "schema": "opp.papers/1.0.0",
   "id": "k_uMOPgH06LSMr4HUI",
-  "issued_at": "2026-12-24T10:13:37Z",
-  "entries": [],
+  "issued_at": "2026-12-24T12:00:27Z",
+  "entries": [
+    {
+      "entry_id": "e_01MAKYS3JPR83D3CGSFDTMT5RG",
+      "paper_id": "opp:sha256:6d63feda56837e1cbeb91b18f0ac9e76abb2f43aacea928aad43cffb846e3b16",
+      "title": "测试论文",
+      "authors": [
+        {
+          "name": "LostAbaddon"
+        }
+      ],
+      "published_at": "2026-12-24T12:00:27Z",
+      "publisher_role": "author",
+      "categories": [
+        "common"
+      ],
+      "abstract": "测试文档",
+      "contents": [
+        {
+          "format": "markdown",
+          "text": "这是一份实现 **[OpenPaperProtocol](https://github.com/LostAbaddon/OpenPaperProtocol)** 的*测试文档*！",
+          "name": "test_paper.md"
+        }
+      ],
+      "year": 2026
+    }
+  ],
   "sig": {
     "alg": "Ed25519",
     "key_id": "k_uMOPgH06LSMr4HUI",
-    "value": "znK8xTWqOW2pPzh7WJxWSh5vLhcGG9yjOJQPsg7d9z3S3t6KjttItDGULIPHtaZBPGjAIAzoLkjjLF_EOMsUCg"
+    "value": "u36lwzgqKJWb4OVjFb_1vTD40dQCm25fxHUKA7oqQgCz4mVa7vD3rB0-71SSP5aZJ7EyIjG1SPcCAzue6RGYDw"
   }
 }
