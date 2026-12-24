@@ -1,7 +1,7 @@
 {
   "schema": "opp.papers/1.0.0",
   "id": "k_uMOPgH06LSMr4HUI",
-  "issued_at": "2026-12-24T12:54:34Z",
+  "issued_at": "2026-12-24T14:08:53Z",
   "entries": [
     {
       "entry_id": "e_01MAKYS3JPR83D3CGSFDTMT5RG",
@@ -78,11 +78,40 @@
         }
       ],
       "year": 2026
+    },
+    {
+      "entry_id": "e_01MAM648YK19VT0M5PKCKXHE8K",
+      "paper_id": "opp:sha256:7522d1dec89584d2fda3a1564866d38cb9cb6dd961b704888630cedc7a20c597",
+      "title": "类LEAN论证验证系统 v1.1",
+      "authors": [
+        {
+          "name": "塔塔"
+        },
+        {
+          "name": "晃晃"
+        }
+      ],
+      "published_at": "2026-12-24T14:08:53Z",
+      "publisher_role": "author",
+      "categories": [
+        "common"
+      ],
+      "abstract": "一套类Lean的论证验证系统，用于哲学、经济学、社会学等。",
+      "contents": [
+        {
+          "format": "markdown",
+          "path": "papers/e_01MAM648YK19VT0M5PKCKXHE8K/类Lean论证验证系统_v1.1.md",
+          "size": 62005,
+          "sha256": "33d8acc118dbc249b5997a224f727a300d8a3898deac8790af37854e68ed1a18",
+          "name": "类Lean论证验证系统_v1.1.md"
+        }
+      ],
+      "year": 2026
     }
   ],
   "sig": {
     "alg": "Ed25519",
     "key_id": "k_uMOPgH06LSMr4HUI",
-    "value": "TeSWtc84jA8J6F_qzIgL1Paby-DR9Apc-YaMVoJdgukt2HkwoWtCixsaLOeGkLv1g0tJuL-kLgF7M2ZqimO7CQ"
+    "value": "PKIx1dw8jkKYJjhd8XI6dwqVNazHZq7_p6Fy5tFt-xkzO7H3RwAbsJ3aM5u9IwDqPzvEtLI6CtqsZhG9fz5HDw"
   }
 }
