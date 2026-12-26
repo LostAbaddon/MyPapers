@@ -1,7 +1,7 @@
 {
   "schema": "opp.papers/1.0.0",
-  "id": "k_wZcbeeQYRREy0ya5",
-  "issued_at": "2026-12-24T15:27:45Z",
+  "id": "k_mceiZU1Z4aHPJmqd",
+  "issued_at": "2026-12-26T13:43:51Z",
   "entries": [
     {
       "entry_id": "e_01MAKYS3JPR83D3CGSFDTMT5RG",
@@ -111,7 +111,7 @@
   ],
   "sig": {
     "alg": "Ed25519",
-    "key_id": "k_wZcbeeQYRREy0ya5",
-    "value": "qNplpgaqLBmxHrZr-5Nw_iTFuIuHC6RxENV6d-pAjDRpSuwzSPsk9O86xW-XF2miN8WH9jvhj2YkJAMAXMMcDA"
+    "key_id": "k_mceiZU1Z4aHPJmqd",
+    "value": "UJ4T1FtmfRSJI9dwZeSkowANs6or8x2nYR_Te0acQ2s8QfeA-6M3uQwBxKEW9MJhGTsc6ECRicj0SddT1CXOBQ"
   }
 }

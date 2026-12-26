@@ -1,11 +1,11 @@
 {
   "schema": "opp.claims/1.0.0",
-  "id": "k_wZcbeeQYRREy0ya5",
-  "issued_at": "2026-12-24T15:27:45Z",
+  "id": "k_mceiZU1Z4aHPJmqd",
+  "issued_at": "2026-12-26T13:43:51Z",
   "records": [],
   "sig": {
     "alg": "Ed25519",
-    "key_id": "k_wZcbeeQYRREy0ya5",
-    "value": "fzQSgshMHcDbyRKJdnCQG76u3nbSDA3UyRyGws_-n13wzZVO3Q01L8ojNMY076PA7JLB4m08eiCNvuQhyfvSBg"
+    "key_id": "k_mceiZU1Z4aHPJmqd",
+    "value": "jJZzfrnI0c2u5o8YJ_DjScneG6suKtodmcWRnUlWpOM9iUcOuhyKZoI8Pl3RAQV8fcsb_Eh2rZSlrfbTHPa8BA"
   }
 }

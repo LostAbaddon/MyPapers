@@ -1,15 +1,15 @@
 {
   "schema": "opp.publisher/1.0.0",
-  "id": "k_wZcbeeQYRREy0ya5",
+  "id": "k_mceiZU1Z4aHPJmqd",
   "kind": "individual",
-  "display_name": "塔塔",
-  "issued_at": "2026-12-24T15:27:45Z",
+  "display_name": "lostabaddon",
+  "issued_at": "2026-12-26T13:43:51Z",
   "keys": [
     {
-      "key_id": "k_wZcbeeQYRREy0ya5",
+      "key_id": "k_mceiZU1Z4aHPJmqd",
       "alg": "Ed25519",
-      "public_key": "7LvTNgfqUsnnOcOPHD4Y-eolIES6ggXyjvntE_EG_a0",
-      "valid_from": "2026-12-24T15:27:45Z",
+      "public_key": "D0R4QuBFyqvODzh4T-DSZkjdAeEY9KDBQKTCbrxNoVs",
+      "valid_from": "2026-12-26T13:43:51Z",
       "valid_until": null
     }
   ],
@@ -17,7 +17,7 @@
   "revoked_keys": [],
   "sig": {
     "alg": "Ed25519",
-    "key_id": "k_wZcbeeQYRREy0ya5",
-    "value": "UEsB_NH8E5tpP0Vp-SFL8MVya_lK1nV1rtjUznUL4dup4orn8lnefu7XqKOIuGWm0Jw2DftLf5EsFLs8Re7NAQ"
+    "key_id": "k_mceiZU1Z4aHPJmqd",
+    "value": "a55pZ-QeSMwmWwfkVLqfxO3KBu0wTvDAjf5xjwW4xghaLOFqQCKvqDo-aicT7HjORUdgRQU43qLUndX4WEifCQ"
   }
 }
